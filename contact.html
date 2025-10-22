@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Me - Asmaa</title>
+  <link rel="stylesheet" href="css/stylecontact.css">
+  <link rel="stylesheet" href="css/styleindex.css">
+
+  <script>
+    function validateForm() {
+      let name = document.forms["contactForm"]["name"].value;
+      let email = document.forms["contactForm"]["email"].value;
+      let country = document.forms["contactForm"]["country"].value;
+      let comment = document.forms["contactForm"]["comment"].value;
+
+      if (name === "" || email === "" || country === "" || comment === ""  ) {
+        alert(" Please fill in all fields!");
+        return false;
+      } else {
+        alert("We’ve received your message, thank you! ");
+        return true;
+      }
+    }
+  </script>
+</head>
+<body>
+
+  
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="contact.html">Contact Me</a>
+  </nav>
+
+  
+  <div class="container">
+    <div class="header">
+      <h1>Contact Me</h1>
+      <h3>Let’s Collaborate ! </h3>
+    </div>
+
+    
+    <form name="contactForm" onsubmit="return validateForm()">
+      <div class="form-group">
+        <label>Full Name:</label><br>
+        <input type="text" name="name" class="input-field"><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" class="input-field"><br>
+
+        <label>Country:</label><br>
+        <input type="text" name="country" class="input-field"><br>
+
+        <label>Comments:</label><br>
+        <textarea name="comment" class="textarea-field"></textarea><br>
+
+        <input type="submit" value="Submit" class="submit-btn">
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>

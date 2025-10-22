@@ -1,0 +1,49 @@
+/* Contact Form Styling */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+label {
+  color: #208c97;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.input-field, .textarea-field {
+  width: 100%;
+  padding: 10px 12px;
+  border: 2px solid #d1c4e9;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  font-family: inherit;
+}
+
+.input-field:focus, .textarea-field:focus {
+  border-color: #9c27b0;
+  box-shadow: 0 0 8px rgba(156, 39, 176, 0.2);
+}
+
+.textarea-field {
+  height: 100px;
+  resize: none;
+}
+
+.submit-btn {
+  background: linear-gradient(90deg, #208c97 0%, #9c27b0 100%);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.3s;
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(156, 39, 176, 0.3);
+}
